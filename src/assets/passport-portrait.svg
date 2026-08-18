@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" role="img" aria-label="Passport portrait illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#e9edf3"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#d89b74"/>
+      <stop offset="100%" stop-color="#b3784f"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="700" fill="url(#bg)"/>
+  <g>
+    <ellipse cx="300" cy="628" rx="230" ry="80" fill="url(#shirt)"/>
+    <path d="M120 640c30-120 98-180 180-180s152 60 180 180" fill="url(#shirt)"/>
+    <path d="M210 220c20-80 50-118 90-118s70 38 90 118c-18-18-44-28-90-28s-72 10-90 28Z" fill="#1f2937"/>
+    <ellipse cx="300" cy="270" rx="128" ry="150" fill="url(#skin)"/>
+    <path d="M190 226c16-87 54-128 110-128s95 40 110 128c-17-29-54-49-110-49s-93 20-110 49Z" fill="#1d2430"/>
+    <ellipse cx="250" cy="282" rx="26" ry="28" fill="#2b1f1b"/>
+    <ellipse cx="350" cy="282" rx="26" ry="28" fill="#2b1f1b"/>
+    <circle cx="256" cy="282" r="9" fill="#f3f4f6"/>
+    <circle cx="344" cy="282" r="9" fill="#f3f4f6"/>
+    <path d="M250 345c22 26 76 26 100 0" fill="none" stroke="#7a4b34" stroke-width="10" stroke-linecap="round"/>
+    <path d="M242 335c16 14 27 18 58 18s42-4 58-18" fill="none" stroke="#8f5a40" stroke-width="12" stroke-linecap="round" opacity="0.6"/>
+    <path d="M228 410c18 32 48 48 72 48s54-16 72-48" fill="none" stroke="#7a4b34" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>
