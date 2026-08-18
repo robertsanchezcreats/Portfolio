@@ -9,7 +9,7 @@ export default function Header() {
     <header className="nav-bar">
       <div className="brand-block" onClick={close}>
         <a href="#top" className="brand-avatar-link" aria-label="Go to top">
-          <img src="/profile.jpg" alt="Robert Sanchez profile" className="brand-avatar" />
+          <img src={`${import.meta.env.BASE_URL}profile.jpg`} alt="Robert Sanchez profile" className="brand-avatar" />
         </a>
         <a href="#top" className="logo full-name" aria-label="Go to top">
           Robert's Portfolio
